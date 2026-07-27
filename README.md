@@ -49,11 +49,10 @@ ________________________________________
 | location_id	| INT	| Foreign Key|
 ________________________________________
 ## 🔗 Entity Relationships
-One Department can have multiple Employees.
-One Location can have multiple Employees.
-Each Employee belongs to one Department and one Location.
-| Departments |
-| -----------| ------- |
+- One Department can have multiple Employees.
+- One Location can have multiple Employees.
+- Each Employee belongs to one Department and one Location.
+- | Departments 
 | Employees |      Locations|
 ________________________________________
 ## DDL Operations Performed
@@ -140,7 +139,7 @@ This project demonstrates the practical implementation of MySQL DDL commands and
 ________________________________________
 ## 👩‍💻 Author
 Sugantha B
-Aspiring Data Analyst
-Skills
-SQL | MySQL | Power BI | Excel | Python | Git & GitHub
+  Aspiring Data Analyst
+Skills |
+  SQL | MySQL | Power BI | Excel | Python | Git & GitHub
 
