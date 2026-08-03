@@ -36,7 +36,7 @@ ________________________________________
 The database contains the following three tables:
 1. Departments
 Stores information about the departments in the organization.
-|Column Name | Data Type | Description|
+| Column Name | Data Type | Description|
 | -----------  | -----------  | ------------ |
 | Department_ID | INT | Primary Key |
 | Department_Name | VARCHAR(100) | Name of the department  |
