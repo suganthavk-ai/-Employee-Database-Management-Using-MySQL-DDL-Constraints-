@@ -34,7 +34,7 @@ ________________________________________
 ________________________________________
 ## 🗂️ Database Structure
 The database contains the following three tables:
-1. Departments
+### 1. Departments
 Stores information about the departments in the organization.
 | Column Name | Data Type | Description|
 | -----------  | -----------  | ------------ |
