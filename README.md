@@ -1,6 +1,6 @@
 Here's a professional and GitHub-friendly README.md for your MySQL assignment.
 # Employee Database Management Using MySQL
-##📌 Project Overview
+## 📌 Project Overview
 This project focuses on designing and managing an Employee Database using MySQL. The database stores and organizes employee, department, and location information while maintaining data accuracy and consistency through Primary Keys, Foreign Keys, and other constraints.
 The project demonstrates practical knowledge of SQL Data Definition Language (DDL), data retrieval, filtering, sorting, grouping, joins, aggregate functions, and window functions.
 ________________________________________
@@ -14,7 +14,7 @@ The objective of this project is to create and manage an employee database that 
 -	Hiring details
 The database is designed using appropriate relationships and constraints to ensure data integrity, consistency, and efficient data management.
 ________________________________________
-##🛠️ Tools and Technologies
+## 🛠️ Tools and Technologies
 1.	Database: MySQL
 2.	Language: SQL
 3.	Concepts Used:
@@ -69,7 +69,7 @@ ________________________________________
 -	Location_ID in the Employees table is linked to Location_ID in the Location table.
 These relationships help maintain consistency and prevent invalid department or location references.
 ________________________________________
-##📚 SQL Concepts Implemented
+## 📚 SQL Concepts Implemented
 ### 1. DISTINCT
 -	Retrieved unique salary values from the Employees table.
 ### 2. Alias (AS)
@@ -104,7 +104,7 @@ Filtered grouped data to identify:
 -	Departments with fewer than three employees.
 -	Locations where female employees have an average age below 30.
 ________________________________________
-##🔄 SQL JOIN Operations
+## 🔄 SQL JOIN Operations
 ### INNER JOIN
 -	Displayed employee names, designations, and department names for employees assigned to departments.
 ### LEFT JOIN
